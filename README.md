@@ -16,15 +16,7 @@ A tabela abaixo apresenta o status de cada sprint, incluindo o período, o progr
 | **4** | 16/10 - 31/10 | **10%** | Relatórios e exportação |
 | **5** | 01/11 - 15/11 | **20%** | Integração com IA |
 
-## 🌟 Visualização de Progresso
 
-Para uma visualização mais dinâmica, o progresso total do projeto pode ser representado por:
-
-<p align="center">
-  <img src="https://media.giphy.com/media/x2xqJlz1IwAV/giphy.gif" alt="GIF de Progresso - Work in Progress" width="200"/>
-</p>
-
----
 
 ## 🔗 Voltar ao Projeto Principal
 
